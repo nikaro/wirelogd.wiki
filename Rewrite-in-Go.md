@@ -13,7 +13,7 @@
 * log output format has changed
 * support for [Wg Gen Web](https://github.com/vx3r/wg-gen-web) has been dropped for now, i plan to re-add it later with other options (ie. parsing WireGuard config for comments)
 
-## What is the future for the Python version?
+## Python version future?
 
 * it is in maintenance mode
 * i will gladly accept patches on the `python` branch
