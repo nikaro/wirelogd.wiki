@@ -12,3 +12,10 @@
 * `sudo` setting has been removed, please use `cap_net_admin` capability instead
 * log output format has changed
 * support for [Wg Gen Web](https://github.com/vx3r/wg-gen-web) has been dropped for now, i plan to re-add it later with other options (ie. parsing WireGuard config for comments)
+
+## What is the future for the Python version?
+
+* it is in maintenance mode
+* i will gladly accept patches on the `python` branch
+* i will try to fix issues in low effort mode
+* i will make 0.x.y releases if needed
